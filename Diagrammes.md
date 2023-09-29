@@ -6,7 +6,9 @@ L'application a été conçue pour éviter le nombre d'objets pour optimiser le 
 
 ## Diagramme de principe
 
+![UML](./Images/UML.png)
 
 # Activité
 
 ## Envoie de trajets depuis la carte micro SD en BLE
+

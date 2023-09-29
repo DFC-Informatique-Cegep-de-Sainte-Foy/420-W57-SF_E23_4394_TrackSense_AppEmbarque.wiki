@@ -30,7 +30,7 @@ Le processus de communication entre un matériel central et un matériel périph
 
 ## Architecture du serveur sur un EPS32
 
-![Principe](/.attachments/GATT-BLE-ESP32-b9d1c00c-5196-42a9-ae0f-e49387f467f0.png)
+![Principe](./Images/GATT_BLE.jpeg)
 
 [Source de l'image](https://randomnerdtutorials.com/esp32-bluetooth-low-energy-ble-arduino-ide/)
 

@@ -8,7 +8,10 @@ L'application a été conçue pour éviter le nombre d'objets pour optimiser le 
 
 ![UML](./Images/UML.png)
 
-# Activité
+# État
 
 ## Envoie de trajets depuis la carte micro SD en BLE
+
+![UML](./Images/Diagramme_Etat_Envoi_Trajet.png)
+
 

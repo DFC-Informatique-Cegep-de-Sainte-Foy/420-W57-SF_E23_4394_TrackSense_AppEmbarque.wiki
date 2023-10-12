@@ -15,6 +15,8 @@ Vous trouverez également les informations nécessaire pour utiliser l'applicati
 
 ## Procédure d'installation
 
+Avant de commencer, il est nécessaire d'avoir effectué le branchement des composants !
+
 1. Télécharger Visual Studio Code [disponible ici](https://code.visualstudio.com/Download)
 1. Installer le pluging PlatformIO [disponible ici](https://platformio.org/install/ide?install=vscode)
 1. Installer Git [disponible ici](https://git-scm.com/downloads)

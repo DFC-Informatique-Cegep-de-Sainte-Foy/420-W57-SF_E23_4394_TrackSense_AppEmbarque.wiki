@@ -30,11 +30,19 @@ Avant de commencer, il est nécessaire d'avoir effectué le branchement des comp
 1. Patienter le temps que PlatformIO se lance automatiquement.
 1. Brancher votre TrackSense avec le cable USB-C.
 1. **!! ATTENTION !!** Il ne doit pas avoir de carte microSD dans le Lilygo
-1. Dans Visual Studio Code, aller dans l'extension PlatformIO puis dans `PROJECT TASKS/esp32dev/General` et cliquer sur `Build` 
+1. Dans Visual Studio Code, aller dans l'extension PlatformIO puis dans `PROJECT TASKS/release/Platform` et cliquer sur `Build Filesystem Image`
+    > ![Compilation File System](./Images/VSCode-Build-Filesystem-Image.PNG)
+1. Vérifier que la compilation à réussie avant de continuer 
+    > ![Compilation File System](./Images/VSCode-Build-Filesystem-Image_Success.PNG)
+1. Dans `PROJECT TASKS/release/General` et cliquer sur `Upload Filesystem Image` 
+    > ![Compilation File System](./Images/VSCode-Upload-Filesystem-Image.PNG)
+1. Patienter jusqu'à ce que le chargement dans le TrackSense soit terminé 
+    > ![Compilation File System](./Images/VSCode-Upload-Filesystem-Image_Success.PNG)
+1. Dans `PROJECT TASKS/release/General` et cliquer sur `Build` 
     > ![Compilation](./Images/VSCode-Build.PNG)
 1. Vérifier que la compilation à réussie avant de continuer 
     > ![Success](./Images/VSCode-Build_Success.PNG)
-1. Dans `PROJECT TASKS/esp32dev/General` et cliquer sur `Upload` 
+1. Dans `PROJECT TASKS/release/General` et cliquer sur `Upload` 
     > ![Chargement](./Images/VSCode-Upload.PNG) 
 1. Patienter jusqu'à ce que le chargement dans le TrackSense soit terminé 
     > ![Success](./Images/VSCode-Upload_Success.PNG)

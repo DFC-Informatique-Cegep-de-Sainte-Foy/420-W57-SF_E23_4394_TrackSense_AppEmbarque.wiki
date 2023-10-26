@@ -1,0 +1,1 @@
+# How the Application Works

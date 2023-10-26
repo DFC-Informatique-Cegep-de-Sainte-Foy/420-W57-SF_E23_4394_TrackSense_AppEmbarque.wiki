@@ -49,4 +49,4 @@ Avant de commencer, il est nécessaire d'avoir effectué le branchement des comp
 1. Votre TrackSense devrait démarrer et la page d'initialisation apparaitre
     > ![Boot](./Images/TS-Reboot.gif)
 1. Débrancher le TrackSense
-1. Félicitation ! Vous avez installer l'application embarquée dans votre TrackSense ! Vous pouvez maintenant passer à la suite [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki#3-votre-cloud) !
+1. Félicitation ! Vous avez installer l'application embarquée dans votre TrackSense ! Vous pouvez maintenant passer à la suite [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home_en-US#3-votre-cloud) !

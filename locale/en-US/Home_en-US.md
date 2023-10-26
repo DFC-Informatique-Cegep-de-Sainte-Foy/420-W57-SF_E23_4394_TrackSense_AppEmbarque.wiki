@@ -1,52 +1,52 @@
-Bienvenue dans l'application embarquée de votre TrackSense !
+# Welcome to your TrackSense Embedded Application!
 
-Vous trouverez ici la description du fonctionnement de l'application embarquée.
+Here, you will find a description of how the embedded application works.
 
-Vous trouverez également les informations nécessaire pour utiliser l'application.
+You will also find the information necessary for using the application.
 
-## Matériel nécessaire
+## Required Hardware
 
-- Le Lilygo de votre TrackSense
-- Un ordinateur
+- Your TrackSense Lilygo
+- A computer
 - Git
 - Visual Studio Code
     - PlatformIO
-- Un cable USB-C
+- A USB-C cable
 
-## Procédure d'installation
+## Installation Procedure
 
-Avant de commencer, il est nécessaire d'avoir effectué le branchement des composants !
+Before getting started, make sure you have connected the components!
 
-1. Télécharger Visual Studio Code [disponible ici](https://code.visualstudio.com/Download)
-1. Installer le pluging PlatformIO [disponible ici](https://platformio.org/install/ide?install=vscode)
-1. Installer Git [disponible ici](https://git-scm.com/downloads)
-1. Récupérer le code de l'application depuis GitHub
-    - Créer un répertoire `TrackSense` à la racine de votre disque dur
-    - Ouvir un terminal dans le répertoire `TrackSense` 
-    - Cloner le dépôt avec la commande `git clone https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque.git`
-1. Exécuter Visual Studio Code
-1. Ouvrir le répertoire `TrackSense/420-W57-SF_E23_4394_TrackSense_AppEmbarque\src\AppEmbarqueeTS` 
-    > ![Ouvrir un dossier](./Images/VSCode-Ouvrir_dossier.PNG)
-1. Patienter le temps que PlatformIO se lance automatiquement.
-1. Brancher votre TrackSense avec le cable USB-C.
-1. **!! ATTENTION !!** Il ne doit pas avoir de carte microSD dans le Lilygo
-1. Dans Visual Studio Code, aller dans l'extension PlatformIO puis dans `PROJECT TASKS/release/Platform` et cliquer sur `Build Filesystem Image`
-    > ![Compilation File System](./Images/VSCode-Build-Filesystem-Image.PNG)
-1. Vérifier que la compilation à réussie avant de continuer 
-    > ![Compilation File System](./Images/VSCode-Build-Filesystem-Image_Success.PNG)
-1. Dans `PROJECT TASKS/release/General` et cliquer sur `Upload Filesystem Image` 
-    > ![Compilation File System](./Images/VSCode-Upload-Filesystem-Image.PNG)
-1. Patienter jusqu'à ce que le chargement dans le TrackSense soit terminé 
-    > ![Compilation File System](./Images/VSCode-Upload-Filesystem-Image_Success.PNG)
-1. Dans `PROJECT TASKS/release/General` et cliquer sur `Build` 
-    > ![Compilation](./Images/VSCode-Build.PNG)
-1. Vérifier que la compilation à réussie avant de continuer 
+1. Download Visual Studio Code [available here](https://code.visualstudio.com/Download)
+2. Install the PlatformIO plugin [available here](https://platformio.org/install/ide?install=vscode)
+3. Install Git [available here](https://git-scm.com/downloads)
+4. Retrieve the application code from GitHub
+    - Create a directory `TrackSense` at the root of your hard drive
+    - Open a terminal in the `TrackSense` directory
+    - Clone the repository using the command `git clone https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque.git`
+5. Run Visual Studio Code
+6. Open the directory `TrackSense/420-W57-SF_E23_4394_TrackSense_AppEmbarque\src\AppEmbarqueeTS`
+    > ![Open a folder](./Images/VSCode-Ouvrir_dossier.PNG)
+7. Wait for PlatformIO to launch automatically.
+8. Connect your TrackSense using the USB-C cable.
+9. **!! ATTENTION !!** There should be no microSD card in the Lilygo.
+10. In Visual Studio Code, go to the PlatformIO extension and then to `PROJECT TASKS/release/Platform`, and click on `Build Filesystem Image`
+    > ![Build File System](./Images/VSCode-Build-Filesystem-Image.PNG)
+11. Verify that the compilation has succeeded before continuing
+    > ![Build File System](./Images/VSCode-Build-Filesystem-Image_Success.PNG)
+12. In `PROJECT TASKS/release/General`, click on `Upload Filesystem Image`
+    > ![Upload File System](./Images/VSCode-Upload-Filesystem-Image.PNG)
+13. Wait until the loading on TrackSense is complete
+    > ![Upload File System](./Images/VSCode-Upload-Filesystem-Image_Success.PNG)
+14. In `PROJECT TASKS/release/General`, click on `Build`
+    > ![Build](./Images/VSCode-Build.PNG)
+15. Verify that the compilation has succeeded before continuing
     > ![Success](./Images/VSCode-Build_Success.PNG)
-1. Dans `PROJECT TASKS/release/General` et cliquer sur `Upload` 
-    > ![Chargement](./Images/VSCode-Upload.PNG) 
-1. Patienter jusqu'à ce que le chargement dans le TrackSense soit terminé 
+16. In `PROJECT TASKS/release/General`, click on `Upload`
+    > ![Upload](./Images/VSCode-Upload.PNG)
+17. Wait until the loading on TrackSense is complete
     > ![Success](./Images/VSCode-Upload_Success.PNG)
-1. Votre TrackSense devrait démarrer et la page d'initialisation apparaitre
+18. Your TrackSense should start, and the initialization page will appear
     > ![Boot](./Images/TS-Reboot.gif)
-1. Débrancher le TrackSense
-1. Félicitation ! Vous avez installer l'application embarquée dans votre TrackSense ! Vous pouvez maintenant passer à la suite [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home_en-US#3-votre-cloud) !
+19. Disconnect the TrackSense
+20. Congratulations! You have installed the embedded application on your TrackSense! You can now proceed to the next step [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/Home_en-US#3-your-cloud)!

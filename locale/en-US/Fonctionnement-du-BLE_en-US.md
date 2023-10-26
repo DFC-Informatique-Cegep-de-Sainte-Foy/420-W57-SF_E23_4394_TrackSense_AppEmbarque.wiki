@@ -1,60 +1,60 @@
 # Bluetooth
 
-## Fonctionnement du Bluetooth Low Energy (BLE) (source : ChatGPT)
+## Operation of Bluetooth Low Energy (BLE) (source: ChatGPT)
 
-Le fonctionnement du Bluetooth BLE est basé sur une architecture client-serveur. Il y a deux rôles principaux dans cette architecture :
+The operation of Bluetooth BLE is based on a client-server architecture. There are two main roles in this architecture:
 
-- Le matériel central (Central) : Il joue le rôle du client et est responsable d'initier et de contrôler les connexions avec les matériels BLE périphériques. Le matériel central est généralement un smartphone, une tablette ou un ordinateur.
+- Central hardware (Central): It acts as the client and is responsible for initiating and controlling connections with BLE peripheral hardware. The central hardware is typically a smartphone, tablet, or computer.
 
-- Le matériel périphérique (Peripheral) : Il joue le rôle du serveur et offre des services et des caractéristiques qui peuvent être utilisés par le matériel central. Les matériel périphériques peuvent être des capteurs, des montres connectées, des trackers de fitness, des thermomètres, etc.
+- Peripheral hardware (Peripheral): It acts as the server and provides services and characteristics that can be used by the central hardware. Peripheral hardware can be sensors, smartwatches, fitness trackers, thermometers, etc.
 
-Le processus de communication entre un matériel central et un matériel périphérique BLE comprend les étapes suivantes :
+The communication process between central hardware and BLE peripheral hardware includes the following steps:
 
-1. Découverte : Le matériel central commence par scanner les environs à la recherche de matériels BLE à proximité. Lorsqu'il détecte un matériel périphérique, il récupère des informations telles que son nom, son identifiant unique (adresse MAC) et les services qu'il offre.
+1. Discovery: The central hardware starts by scanning the surroundings for nearby BLE hardware. When it detects peripheral hardware, it retrieves information such as its name, unique identifier (MAC address), and the services it offers.
 
-2. Connexion : Une fois que le matériel central a identifié le matériel périphérique avec lequel il souhaite communiquer, il établit une connexion avec celui-ci. Cette connexion est généralement initiée par le matériel central.
+2. Connection: Once the central hardware has identified the peripheral hardware it wants to communicate with, it establishes a connection with it. This connection is typically initiated by the central hardware.
 
-3. Services et caractéristiques : Une fois la connexion établie, le matériel central explore les services et les caractéristiques offerts par le matériel périphérique. Les services sont des ensembles de fonctionnalités logiques, tandis que les caractéristiques sont des unités de données spécifiques qui peuvent être lues, écrites ou notifiées.
+3. Services and Characteristics: Once the connection is established, the central hardware explores the services and characteristics offered by the peripheral hardware. Services are sets of logical functionalities, while characteristics are specific data units that can be read, written, or notified.
 
-4. Échange de données : Le matériel central peut interagir avec les caractéristiques du matériel périphérique en lisant ou en écrivant des données. Ces données peuvent représenter des mesures de capteurs, des commandes à exécuter, des informations d'état, etc.
+4. Data Exchange: The central hardware can interact with the characteristics of the peripheral hardware by reading or writing data. This data can represent sensor readings, commands to execute, status information, and more.
 
-5. Interaction Client-Serveur : Le dispositif central peut agir en tant que client, demandant des données au périphérique (par exemple, en lisant une valeur de fréquence cardiaque) ou en configurant le périphérique (par exemple, en définissant des préférences de notification). Le périphérique agit en tant que serveur, répondant à ces demandes.
+5. Client-Server Interaction: The central device can act as a client, requesting data from the peripheral device (e.g., reading a heart rate value) or configuring the device (e.g., setting notification preferences). The peripheral device acts as a server, responding to these requests.
 
-6. Modes de Transmission des Données :
+6. Data Transmission Modes:
 
-   - Notification : Le périphérique peut envoyer des mises à jour de données au central sans que ce dernier le demande explicitement. C'est utile pour des données en temps réel telles que les lectures de capteurs.
-   - Indication : Similaire aux notifications, mais le périphérique attend un accusé de réception du central après avoir envoyé une mise à jour.
-   - Lecture/Écriture : Le central peut lire des données depuis les caractéristiques ou écrire des données selon les besoins.
+   - Notification: The peripheral device can send data updates to the central device without the latter explicitly requesting them. This is useful for real-time data such as sensor readings.
+   - Indication: Similar to notifications, but the peripheral device expects an acknowledgment from the central device after sending an update.
+   - Read/Write: The central device can read data from characteristics or write data as needed.
 
-7. Déconnexion : Lorsque la communication entre les matériels central et périphérique n'est plus nécessaire, le matériel central peut se déconnecter du matériel périphérique.
+7. Disconnection: When communication between central and peripheral hardware is no longer needed, the central hardware can disconnect from the peripheral hardware.
 
-## Architecture du serveur sur un EPS32
+## Server Architecture on an ESP32
 
-![Principe](./Images/GATT_BLE.jpeg)
+![Principle](./Images/GATT_BLE.jpeg)
 
-[Source de l'image](https://randomnerdtutorials.com/esp32-bluetooth-low-energy-ble-arduino-ide/)
+[Image Source](https://randomnerdtutorials.com/esp32-bluetooth-low-energy-ble-arduino-ide/)
 
-Un serveur BLE sur un ESP est composé comme l'indique l'image ci-dessus. 
-- Le profil est l'ensemble des services qu'offre l'ESP. 
-- Un service est généralement lié à un capteur (ex: BME280). Chaque service doit avoir un identifiant unique.
-- Les caractéristiques sont liées à chaque valeur que fourni le capteur (ex: température, pression, humidité). Chaque caractéristique doit avoir un identifiant unique.
-- Chaque caractéristique est composée de propriétés, d'une valeur et d'une description :
-    - Les propriétés peuvent-être : lecture (le client peut lire la valeur), écriture (le client peut modifier la valeur) et la notification (le serveur envoie la valeur).
-    - La valeur de type `String` en écriture et `std::string` en lecture (sur l'ESP). La taille maximale de la valeur de la caractéristique est de 512 octets (soit 512 caractères).
-    - La description doit avoir un identifiant unique. C'est une `String` qui sera simplement affichée pour décrire la valeur.
+A BLE server on an ESP is composed as shown in the image above.
+- The profile is the set of services offered by the ESP.
+- A service is generally related to a sensor (e.g., BME280). Each service must have a unique identifier.
+- Characteristics are related to each value provided by the sensor (e.g., temperature, pressure, humidity). Each characteristic must have a unique identifier.
+- Each characteristic consists of properties, a value, and a description:
+    - Properties can be: read (the client can read the value), write (the client can modify the value), and notify (the server sends the value).
+    - The value is of type `String` for writing and `std::string` for reading (on the ESP). The maximum size of the characteristic value is 512 bytes (or 512 characters).
+    - The description must have a unique identifier. It is a `String` that will be displayed to describe the value.
 
-L'ESP va faire de la publicité de son Profil pour être visible par les clients. Lorsqu'un client est connecté, il arrête de faire de la publicité. 
+The ESP will advertise its Profile to be visible to clients. When a client is connected, it stops advertising.
 
-## Numéros assigmés
+## Assigned Numbers
 
-Il y a des normes utilisées concernant des UUID pour l'apparence, les services, les caractéristiques et les descripteurs. L’ensemble des numéros assignés sont disponibles [sur le site officiel](https://www.bluetooth.com/specifications/assigned-numbers/).
+There are standards used for UUIDs for appearance, services, characteristics, and descriptors. All assigned numbers are available [on the official website](https://www.bluetooth.com/specifications/assigned-numbers/).
 
-Par exemple le niveau de batterie du matériel périphérique est reconnu partout, il faut définir les UUID suivant :
-- service : `0x180F`
-- caractéristique : `0x2A19`
-- descripteur : `0x2901`
+For example, the battery level of peripheral hardware is recognized everywhere; you need to define the following UUIDs:
+- Service: `0x180F`
+- Characteristic: `0x2A19`
+- Descriptor: `0x2901`
 
-Par exemple, pour définir que le serveur soit une souris, il faut définir l'apparence avec l'UUID  `0x03C2`.
+For example, to define the server as a mouse, you need to define the appearance with UUID `0x03C2`.
 
-## Références utiles :
-- [Raspberryme : Serveur et client ESP32 BLE (Bluetooth Low Energy)](https://www.raspberryme.com/serveur-et-client-esp32-ble-bluetooth-low-energy/)
+## Useful References:
+- [Raspberryme: ESP32 BLE (Bluetooth Low Energy) Server and Client](https://www.raspberryme.com/serveur-et-client-esp32-ble-bluetooth-low-energy/)

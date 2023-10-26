@@ -1,8 +1,10 @@
-Liste des services et de caractéristiques que va avoir l'application embarquée. Les UUID qui ont le format `0x0000` sont des UUID définis par convention.
+# List of Services and Characteristics for the Embedded Application
 
-Les éléments en **gras** sont terminés.
+The UUIDs with the format `0x0000` are conventionally defined UUIDs.
 
-Format des dates : `23-12-2022T12:00:12`.
+Items in **bold** are complete.
+
+Date format: `23-12-2022T12:00:12`.
 
 | **Service** | **UUID** | **Characteristic** | **UUID** | **Type** | **Unit** | **Format** |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -18,8 +20,8 @@ Format des dates : `23-12-2022T12:00:12`.
 |  |  | Distance | a3e6f2da-7151-4969-a1a4-24f3348bbb30 | float | km |  |
 |  |  | Points | 1a64ede9-7482-44f8-8d57-af62e78a8efc | string | csv | `id;lat;long;alt` |
 |  |  | NumberOfPoints | 15f43047-b38a-4ed4-9a55-2b68687863d0 | int |  |  |
-| **CompletedRide** | **62ffab64-3646-4fb9-88d8-541deb961192** | **Data** | **51656aa8-b795-427f-a96c-c4b6c57430dd** | **string** | **csv** | Statistiques : `id;PlannedRideId;MaxSpeed;AvgSpeed;DateBegin;DateEnd;Duration;Distance;NbOdPoints;NbOfFalls`<br>Point : `Step;Latitude;Longitude;Altitude;Temperature;Speed;Date;DurationInSecond` |
-|  |  | **Notification** | **61656aa8-b795-427f-a96c-c4b6c57430dd** | **string OU int** |  | Depuis l'app. embarquée :`sending` pour informer de l'envoi.<br> Depuis l'app. mobile : `0` pour valider la réception des stats, `numéroPoint` pour valider la réception du point |
+| **CompletedRide** | **62ffab64-3646-4fb9-88d8-541deb961192** | **Data** | **51656aa8-b795-427f-a96c-c4b6c57430dd** | **string** | **csv** | Statistics: `id;PlannedRideId;MaxSpeed;AvgSpeed;DateBegin;DateEnd;Duration;Distance;NbOdPoints;NbOfFalls`<br>Point: `Step;Latitude;Longitude;Altitude;Temperature;Speed;Date;DurationInSecond` |
+|  |  | **Notification** | **61656aa8-b795-427f-a96c-c4b6c57430dd** | **string OR int** |  | From the embedded app: `sending` to inform about sending.<br>From the mobile app: `0` to confirm the receipt of stats, `pointNumber` to confirm the receipt of the point |
 | Gyroscope | ab3a317e-dfab-48e1-941e-6c15d85513dd | AngleX | a8139aab-28f2-42c8-ad0e-5393ed32e95a | float | ? |  |
 |  |  | AngleY | 3bccb762-72c1-46c7-b745-b8917e796915 | float | ? |  |
 |  |  | AngleZ | 513c4017-7616-4eb5-bb1b-5b28d0648d77 | float | ? |  |

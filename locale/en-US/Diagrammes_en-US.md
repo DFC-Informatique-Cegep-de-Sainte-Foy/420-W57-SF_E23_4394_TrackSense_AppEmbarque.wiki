@@ -1,17 +1,15 @@
 # UML
 
-## Principe
+## Principle
 
-L'application a été conçue pour éviter le nombre d'objets pour optimiser le temps entre chaque boucle. Elle a été pensée pour que chaque module réagisse à un état qui se situe dans `TSProperties`. Ainsi chaque module lit et écrit dans `TSProperties`.
+The application was designed to minimize the number of objects to optimize the time between each loop. It was designed so that each module responds to a state located in `TSProperties`. Therefore, each module reads and writes to `TSProperties`.
 
-## Diagramme de principe
+## Principle Diagram
 
 ![UML](./Images/UML.png)
 
-# État
+# State
 
-## Envoie de trajets depuis la carte micro SD en BLE
+## Sending Routes from the micro SD card over BLE
 
 ![UML](./Images/Diagramme_Etat_Envoi_Trajet.png)
-
-

@@ -23,9 +23,9 @@ Avant de commencer, il est nécessaire d'avoir effectué le branchement des comp
 4. Récupérer le code de l'application depuis GitHub
     - Créer un répertoire `TrackSense` à la racine de votre disque dur
     - Ouvir un terminal dans le répertoire `TrackSense` 
-    - Cloner le dépôt avec la commande `git clone https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque.git`
+    - Cloner le dépôt avec la commande `git clone https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppEmbarque.git`
 5. Exécuter Visual Studio Code
-6. Ouvrir le répertoire `TrackSense/420-W57-SF_E23_4394_TrackSense_AppEmbarque\src\AppEmbarqueeTS` 
+6. Ouvrir le répertoire `TrackSense/420-W57-SF_TrackSense_AppEmbarque\src\AppEmbarqueeTS` 
     > ![Ouvrir un dossier](./Images/VSCode-Ouvrir_dossier.PNG)
 7. Patienter le temps que PlatformIO se lance automatiquement.
 8. Brancher votre TrackSense avec le cable USB-C.

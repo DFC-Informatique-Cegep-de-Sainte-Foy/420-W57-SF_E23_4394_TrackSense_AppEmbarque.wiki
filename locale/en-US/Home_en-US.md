@@ -23,9 +23,9 @@ Before getting started, make sure you have connected the components!
 4. Retrieve the application code from GitHub
     - Create a directory `TrackSense` at the root of your hard drive
     - Open a terminal in the `TrackSense` directory
-    - Clone the repository using the command `git clone https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque.git`
+    - Clone the repository using the command `git clone https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppEmbarque.git`
 5. Run Visual Studio Code
-6. Open the directory `TrackSense/420-W57-SF_E23_4394_TrackSense_AppEmbarque\src\AppEmbarqueeTS`
+6. Open the directory `TrackSense/420-W57-SF_TrackSense_AppEmbarque\src\AppEmbarqueeTS`
     > ![Open a folder](./Images/VSCode-Ouvrir_dossier.PNG)
 7. Wait for PlatformIO to launch automatically.
 8. Connect your TrackSense using the USB-C cable.
